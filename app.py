@@ -36,3 +36,4 @@ if st.button("Predict"):
         st.error("⚠️ The person HAS Parkinson’s Disease")
     else:
         st.success("✅ The person does NOT have Parkinson’s Disease")
+
